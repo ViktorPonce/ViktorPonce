@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 
-import { authService } from "../services/authService";
+import { authService } from "../services/authService.js";
 
 export default function Register() {
   const router = useRouter();
